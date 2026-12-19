@@ -1,0 +1,9 @@
+{
+  "data": "real Sentinel-2 Trichy, ESA WorldCover 2021 labels, spatial hold-out",
+  "classification": {
+    "overall_accuracy": 0.702,
+    "f1": 0.487,
+    "iou": 0.3661,
+    "kappa": 0.5803
+  }
+}

@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+fastapi
+uvicorn[standard]
+pytest
+httpx
+rasterio
+numpy
+pillow
+torch
+scipy
